@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="RESET.css" />
+    <link rel="stylesheet" href="w3.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+
+    <title>SONAR CODE</title>
+    <style>
+      /* Definições do sidebar */
+      .w3-sidebar {
+        width: 120px;
+        background: #0a4174;
+        /*Fonte para todas as tags listadas abaixo */
+      }
+      body,
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-family: "montserraf", sans-serif;
+      }
+      #main {
+        margin-left: 120px;
+      }
+      .w3-row-padding img {
+        margin-bottom: 12px;
+      }
+      @media only screen and (max-width: 600px) {
+        #main {
+          margin-left: 0;
+        }
+      }
+    </style>
+  </head>
+
+  <body style="background-color: #7788a0">
+    <div class="w3-top w3-hide-large w3-hide-medium">
+      <!-- NAVBAR LEMBRAR DE COLOCAR AQUI -->
+      <nav
+        class="w3-bar w3-black w3-opacity w3-hover-opacity-off w3-small"
+        style="display: flex; justify-content: space-around; text-align: center"
+      >
+        <a href="#home" class="w3-bar-item w3-button">HOME</a>
+        <a href="#sobre" class="w3-bar-item w3-button">SOBRE</a>
+        <a href="#parceiros" class="w3-bar-item w3-button">PARCEIROS</a>
+        <a href="#serviços" class="w3-bar-item w3-button">SERVIÇOS</a>
+        <a href="#faq" class="w3-bar-item w3-button">FAQ</a>
+        <a href="#contato" class="w3-bar-item w3-button">CONTATO</a>
+      </nav>
+    </div>
+    <nav class="w3-sidebar w3-bar-block w3-center w3-hide-small">
+      <!--- Configurações da classe para home-->
+
+      <a
+        href="#home"
+        class="w3-bar-item w3-button w3-padding-large w3-hover-gray w3- hover-text-black w3-text-white"
+      >
+        <!---classe “fa fa-home”, que irá inserir um ícone da biblioteca Font Awesome Icons;
+- a segunda classe, “w3-xxlarge”, que tem a função de deixar esse ícone maior e por fim,
+- a última tag <p> com a palavra home escrita nela-->
+        <i class="fa fa-home w3-xxlarge"></i>
+        <p>HOME</p>
+      </a>
+      <!-- Sobre -->
+      <a
+        href="#sobre"
+        class="w3-bar-item w3-button w3-padding-large w3-hover-gray w3- hover-text-black w3-text-white"
+      >
+        <i class="fa fa-building w3-xxlarge"></i>
+        <p>SOBRE</p>
+      </a>
+
+      <!-- Parceiros -->
+      <a
+        href="#parceiros"
+        class="w3-bar-item w3-button w3-padding-large w3-hover-gray w3- hover-text-black w3-text-white"
+      >
+        <i class="fa fa-users w3-xxlarge"></i>
+        <p>PARCEIROS</p>
+      </a>
+      <!--SERVIÇOS-->
+      <a
+        href="#serviços"
+        class="w3-bar-item w3-button w3-padding-large w3-hover-gray w3- hover-text-black w3-text-white"
+      >
+        <i class="fa fa-cogs w3-xxlarge"></i>
+        <p>SERVIÇOS</p>
+      </a>
+      <!-- faq -->
+      <a
+        href="#faq"
+        class="w3-bar-item w3-button w3-padding-large w3-hover-gray w3-hover-text-black w3-text-white"
+      >
+        <i class="fa fa-question-circle w3-xxlarge"></i>
+        <p>FAQ</p>
+      </a>
+      <!-- Contato -->
+      <a
+        href="#contato"
+        class="w3-bar-item w3-button w3-padding-large w3-hover-gray w3- hover-text-black w3-text-white"
+      >
+        <i class="fa fa-envelope w3-xxlarge"></i>
+        <p>CONTATO</p>
+      </a>
+    </nav>
+
+    <div class="w3-padding-large" id="main">
+      <!-- container header 
+        ,w3-container - sua função é prover uma padronizaçãoentre seus elementos.
+,w3-padding -32 - define espaços entorno da div.
+,w3-center - centraliza todos os elementos contidos dentro desta tag.
+
+        -->
+      <header class="w3-container w3-padding-32 w3-center" id="home">
+        <h1>
+          <img
+            src="IMG/FUNDO1.png"
+            alt="Logo SC"
+            class="w3-image"
+            width="100%"
+          />
+        </h1>
+        <br />
+        <h1>
+          <img
+            src="IMG/FUNDO 2.png"
+            alt="IMAGEM DE FUNDO"
+            class="w3- image"
+            width="100%"
+          />
+        </h1>
+      </header>
+    </div>
+    <!--SOBRE A EMPRESA-->
+    <div class="w3-content w3-padding-64" id="sobre">
+      <!--Atribuições do texto-->
+      <h2 class="w3-hover-text-black">Sobre a Empresa</h2>
+      <hr style="width: 200px" class="w3-opacity" />
+      <!--INFORMAÇÕES DA EMPRESA-->
+      <div class="w3-row w3-padding-16 w3-section w3-light-grey w3-center">
+        <div class="w3-container w3-section">
+          <span class="w3-large"
+            >A Sonar Code é especializada em soluções tecnológicas para empresas
+            que operam com dados marítimos. Nosso objetivo é capacitar nossos
+            clientes com ferramentas inteligentes, seguras e personalizáveis
+            para transformar dados do oceano em decisões estratégicas.</span
+          >
+        </div>
+      </div>
+
+      <!--Configurações de estilo e lista de informações.-->
+      <ul class="w3-ul w3-hoverable w3-center w3-white">
+        <li class="w3-blue w3-xlarge w3-padding-32">Nosso software permite:</li>
+        <li class="w3-padding-16">
+          Desenvolver e operar sistemas, aplicações e interfaces voltadas ao
+          ambiente marítimo
+        </li>
+        <li class="w3-padding-16">
+          Integrar e manter estruturas de banco de dados com informações
+          oceanográficas e logísticas
+        </li>
+        <li class="w3-padding-16">
+          Codificar programas e projetar sistemas de informação para operações
+          portuárias, pesca e navegação
+        </li>
+        <li class="w3-padding-16">
+          Selecionar ferramentas e sistemas operacionais conforme as
+          necessidades específicas de cada operação
+        </li>
+        <li class="w3-padding-16">
+          Aplicar soluções que minimizam riscos à segurança da informação e à
+          integridade dos dados marítimos
+        </li>
+        <li class="w3-padding-16">
+          Identificar oportunidades e tendências tecnológicas no setor marítimo
+          e logístico
+        </li>
+      </ul>
+      <div class="w3-padding-64 w3-content" id="parceiros">
+        <h2 class="w3-text-black">Parceiros</h2>
+        <hr style="width: 200px" class="w3-opacity" />
+
+        <!-- Agrupamento de logos dentro da mesma div -->
+        <div
+          class="w3-row w3-row-padding"
+          style="
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            text-align: center;
+            flex-wrap: wrap;
+          "
+        >
+          <!--Empresas parceiras- CLS BRASIL-->
+          <div>
+            <img
+              src="IMG/cls brasil.jpeg"
+              style="width: 200px"
+              class="w3-opacity w3-hover-opacity-off"
+            />
+            <a
+              href="https://brasil.groupcls.com/"
+              target="_blank"
+              style="color: #08467c; text-decoration: none"
+            >
+              <h3 style="margin: 0">CLS Brasil</h3>
+            </a>
+          </div>
+          <!--Empresas parceiras- RIONAV-->
+          <div>
+            <img
+              src="IMG/rionav.jpg"
+              style="width: 200px"
+              class="w3-opacity w3-hover-opacity-off"
+            />
+
+            <a
+              href="https://www.rionav.com.br/"
+              target="_blank"
+              style="color: #08467c; text-decoration: none"
+            >
+              <h3 style="margin: 0">RIONAV</h3>
+            </a>
+          </div>
+          <!--Empresas parceiras- TIDEWISE-->
+          <div>
+            <img
+              src="IMG/tidewise.png"
+              style="width: 200px"
+              class="w3-opacity w3-hover-opacity-off"
+            />
+            <a
+              href="https://www.tidewise.io/"
+              target="_blank"
+              style="color: #08467c; text-decoration: none"
+            >
+              <h3 style="margin: 0">TideWise</h3>
+            </a>
+          </div>
+        </div>
+      </div>
+      <!-- SERVIÇOS -->
+
+      <div class="w3-content w3-padding-64" id="serviços">
+        <!--Atribuições do texto-->
+        <h2 class="w3-hover-text-black">Serviços</h2>
+        <hr style="width: 200px" class="w3-opacity" />
+        <!-- inclusão das imagens para o slideshow automático -->
+        <div class="w3-content w3-section w3-center">
+          <img
+            class="mySlides"
+            src="https://i.pinimg.com/736x/2b/3d/2d/2b3d2ddce99e79b07d5d123021323064.jpg"
+            alt="Imagem 1"
+            style="width: 60%; height: 60%; display: block; margin: auto"
+          />
+
+          <img
+            class="mySlides"
+            src="https://i.pinimg.com/736x/a9/4d/a4/a94da45e8d0b855741ebd58e92516f39.jpg"
+            alt="Imagem 2"
+            style="width: 60%; height: 60%; display: block; margin: auto"
+          />
+
+          <img
+            class="mySlides"
+            src="https://i.pinimg.com/736x/72/0a/53/720a532353383a92c5d87b02a0d0003b.jpg"
+            alt="Imagem 3"
+            style="width: 60%; height: 60%; display: block; margin: auto"
+          />
+          <img
+            class="mySlides"
+            src="https://i.pinimg.com/736x/f6/37/18/f637186d3eb53d72d1597c4c7dee6faa.jpg"
+            alt="Imagem 4"
+            style="width: 60%; height: 60%; display: block; margin: auto"
+          />
+        </div>
+        <!-- USO DO JAVASCRIPT PARA O SLIDESHOW AUTOMÁTICO -->
+        <script>
+          var myIndex = 0;
+          carousel();
+          function carousel() {
+            var i;
+            var x = document.getElementsByClassName("mySlides");
+            for (i = 0; i < x.length; i++) {
+              x[i].style.display = "none";
+            }
+            myIndex++;
+            if (myIndex > x.length) {
+              myIndex = 1;
+            }
+            x[myIndex - 1].style.display = "block";
+            setTimeout(carousel, 3000); // IMAGEM A CADA 3 SEGUNDOS
+          }
+        </script>
+      </div>
+    </div>
+    <!--faq-->
+    <div class="w3-padding-64 w3-content" id="faq">
+      <h2 class="w3-text-black">FAQ</h2>
+      <hr style="width: 200px" class="w3-opacity" />
+
+      <ul class="w3-ul w3-hoverable w3-white">
+        <li class="w3-blue w3-xlarge w3-padding-32">Perguntas Frequentes:</li>
+        <li class="w3-padding-16 w3-hover-gray">
+          1. A Sonar Code oferece suporte técnico após a implantação?
+        </li>
+        <li class="w3-padding-16 w3-hover-blue">
+          Sim. Nossa equipe acompanha todo o processo de implantação e fornece
+          suporte contínuo, incluindo treinamentos, atualizações e atendimento
+          remoto para garantir que sua operação nunca fique parada.
+        </li>
+        <li class="w3-padding-16 w3-hover-gray">
+          2. É possível integrar o software da Sonar Code com sistemas já
+          existentes na empresa?
+        </li>
+        <li class="w3-padding-16 w3-hover-blue">
+          Com certeza. Desenvolvemos conectores e APIs que permitem integração
+          com ERPs, sistemas portuários, plataformas de logística e bancos de
+          dados internos, sem necessidade de substituir o que você já utiliza.
+        </li>
+        <li class="w3-padding-16 w3-hover-gray">
+          3. A Sonar Code trabalha com soluções sob demanda?
+        </li>
+        <li class="w3-padding-16 w3-hover-blue">
+          Sim. Além dos módulos prontos, oferecemos desenvolvimento
+          personalizado para atender necessidades específicas de cada cliente,
+          seja em relatórios exclusivos, dashboards customizados ou novas
+          funcionalidades.
+        </li>
+      </ul>
+    </div>
+    <!--CONTATO-->
+    <div class="w3-padding-128 w3-content w3-text-grey" id="contato">
+      <h2 class="w3-text-black">Contato</h2>
+      <hr style="width: 200px" class="w3-opacity" />
+
+      <!--informações do cliente para entrar em contato-->
+      <div class="w3-section w3-text-black">
+        <p>
+          <i
+            class="fa fa-map-marker fa-fw w3-text-white w3-xxlarge w3-marginright"
+          ></i>
+          São Paulo, Brasil
+        </p>
+        <p>
+          <i
+            class="fa fa-phone fa-fw w3-text-white w3-xxlarge w3-marginright"
+          ></i>
+          Telefone: 11 0000-0000
+        </p>
+        <p>
+          <i
+            class="fa fa-envelope fa-fw w3-text-white w3-xxlarge w3-marginright"
+          >
+          </i>
+          Email: sonar.code@gmail.com
+        </p>
+        <!--Formulário-->
+        <br />
+        <p style="color: black">Entre em contato:</p>
+        <br />
+        <form>
+          <p>
+            <input
+              class="w3-input w3-padding-16"
+              type="text"
+              placeholder="Nome"
+              required
+              name="Nome"
+            />
+          </p>
+          <p>
+            <input
+              class="w3-input w3-padding-16"
+              type="text"
+              placeholder="Email"
+              required
+              name="Email"
+            />
+          </p>
+          <p>
+            <input
+              class="w3-input w3-padding-16"
+              type="text"
+              placeholder="Assunto"
+              required
+              name="Assunto"
+            />
+          </p>
+          <p>
+            <input
+              class="w3-input w3-padding-16"
+              placeholder="Menssagem"
+              required
+              name="Mensagem"
+            />
+          </p>
+          <p>
+            <br />
+            <button
+              class="w3-button w3-light-grey w3-padding-large"
+              type="submit"
+            >
+              <i class="fa fa-paper-plane"></i> Enviar mensagem
+            </button>
+          </p>
+        </form>
+      </div>
+    </div>
+    <!--Acesso aos links no final da página-->
+    <div>
+      <footer
+        class="w3-content w3-padding-64 w3-text-black w3-xlarge w3-center"
+      >
+        <a href="https://www.facebook.com/?locale=pt_BR" target="_blank">
+          <i class="fa fa-facebook-official w3-hover-opacity"></i>
+        </a>
+        <a href="https://www.instagram.com/" target="_blank">
+          <i class="fa fa-instagram w3-hover-opacity"></i>
+        </a>
+        <a href="https://br.linkedin.com/" target="_blank">
+          <i class="fa fa-linkedin w3-hover-opacity"></i>
+        </a>
+        <p class="w3-medium">
+          Powered by
+          <a href="" target="_blank" class="">SCODE</a>
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>

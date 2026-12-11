@@ -23,5 +23,8 @@ Site institucional fictício desenvolvido para a **Sonar Code**, com seções so
 - W3.CSS
 
 ## 🚀 Como visualizar
-1. Baixe ou clone o repositório.
-2. Abra o arquivo **`index.html`** no navegador.
+
+Acesse o site direto no navegador pelo **GitHub Pages**:
+👉 [https://flavia-csantos.github.io/Sonar_Code/](https://flavia-csantos.github.io/Sonar_Code/)
+
+*(Ou baixe o repositório e abra o `index.html` localmente.)*
